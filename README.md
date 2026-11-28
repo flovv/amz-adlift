@@ -2,7 +2,7 @@
 
 Local-first Python package, CLI, and MCP server that separates **true incremental Amazon PPC lift** from **organic cannibalization** using your exported Seller Central reports.
 
-**Docs & Interactive Examples:** https://flovv.github.io/amz-adlift/ · **Agent Skill:** https://skills.sh/flovv/amz-adlift/amz-adlift · **Get Pro:** https://buy.polar.sh/polar_cl_Z5M3rAZvxaZs0uflpYT6kB9PnQKliyOEVNNNH3NVEaR
+**Docs & Interactive Examples:** https://flovv.github.io/amz-adlift/ · **PyPI:** https://pypi.org/project/amz-adlift/ · **Agent Skill:** https://skills.sh/flovv/amz-adlift/amz-adlift · **Get Pro:** https://buy.polar.sh/polar_cl_Z5M3rAZvxaZs0uflpYT6kB9PnQKliyOEVNNNH3NVEaR
 
 ## What You Get
 
