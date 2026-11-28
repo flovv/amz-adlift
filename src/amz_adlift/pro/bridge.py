@@ -8,6 +8,8 @@ from typing import Any, Optional
 
 from amz_adlift.contracts.exceptions import ProLicenseError
 
+PRO_CHECKOUT_URL = "https://buy.polar.sh/polar_cl_Z5M3rAZvxaZs0uflpYT6kB9PnQKliyOEVNNNH3NVEaR"
+
 
 def get_pro_module() -> Optional[ModuleType]:
     """Attempt to import `amz_adlift_pro` at runtime; return None if unavailable."""
@@ -30,7 +32,8 @@ def require_pro() -> ModuleType:
     mod = get_pro_module()
     if mod is None:
         raise ProLicenseError(
-            "This feature requires `amz_adlift_pro`. Activate a Polar.sh license key via "
+            "This feature requires `amz_adlift_pro`. Get a license key at "
+            f"{PRO_CHECKOUT_URL} and activate via "
             "`amz-adlift auth install-pro --key <KEY>` or the `activate_amz_adlift_pro` MCP tool."
         )
     if hasattr(mod, "assert_licensed"):

@@ -2,7 +2,7 @@
 
 Local-first Python package, CLI, and MCP server that separates **true incremental Amazon PPC lift** from **organic cannibalization** using your exported Seller Central reports.
 
-**Docs & Interactive Examples:** https://flovv.github.io/amz-adlift/ · **Agent Skill:** https://skills.sh/flovv/amz-adlift/amz-adlift
+**Docs & Interactive Examples:** https://flovv.github.io/amz-adlift/ · **Agent Skill:** https://skills.sh/flovv/amz-adlift/amz-adlift · **Get Pro:** https://buy.polar.sh/polar_cl_Z5M3rAZvxaZs0uflpYT6kB9PnQKliyOEVNNNH3NVEaR
 
 ## What You Get
 
@@ -67,6 +67,8 @@ amz-adlift mcp
 ```
 
 ### Pro Engine Commands (Optional)
+
+Get a Pro license key at https://buy.polar.sh/polar_cl_Z5M3rAZvxaZs0uflpYT6kB9PnQKliyOEVNNNH3NVEaR, then activate:
 
 ```bash
 # Activate a Polar.sh Pro license and install the matching platform wheel
@@ -208,4 +210,4 @@ Requires $\ge 4$ aligned weeks per `(asin, search_query)`:
 ## Open Core & Pro Extension
 
 - **`amz-adlift` (this repo, MIT):** Pure Python (`>=3.10`) multi-format parsers, funnel isolation, 4-quadrant classifier, white-label HTML/PDF reports, AMC SQL/Markov attribution, CLI, and FastMCP server.
-- **`amz_adlift_pro` (optional licensed extension):** Compiled Cython engine for asymmetric velocity-to-rank elasticity, 21-day bid-cut simulation, KKT equimarginal budget allocation, and Seller Central bulk `.xlsx` bid updates.
+- **`amz_adlift_pro` (optional licensed extension):** Compiled Cython engine for asymmetric velocity-to-rank elasticity, 21-day bid-cut simulation, KKT equimarginal budget allocation, and Seller Central bulk `.xlsx` bid updates ([Get Pro License](https://buy.polar.sh/polar_cl_Z5M3rAZvxaZs0uflpYT6kB9PnQKliyOEVNNNH3NVEaR)).
