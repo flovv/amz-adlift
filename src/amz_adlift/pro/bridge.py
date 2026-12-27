@@ -44,6 +44,40 @@ def require_pro() -> ModuleType:
     return mod
 
 
+def predict_cannibal_pfn(
+    *,
+    total_sales: list[float],
+    branded_ad_sales: list[float],
+    generic_ad_sales: list[float],
+    branded_spend: list[float],
+    generic_spend: list[float],
+    buy_box_pct: list[float],
+    asp: list[float],
+) -> dict[str, Any]:
+    """
+    [Pro-only] Zero-shot AMZ-Cannibal-PFN inference returning posterior mean,
+    std, and 90% credible intervals for `kappa_brand`, `branded_iroas`,
+    `generic_iroas`, and `itacos`. Raises `ProLicenseError` if unlicensed.
+    """
+    mod = require_pro()
+    if not hasattr(mod, "predict_cannibalization_pfn"):
+        raise ProLicenseError(
+            "Installed `amz_adlift_pro` wheel is missing `predict_cannibalization_pfn`. "
+            "Upgrade your Pro wheel from Polar.sh."
+        )
+    return dict(
+        mod.predict_cannibalization_pfn(
+            total_sales=total_sales,
+            branded_ad_sales=branded_ad_sales,
+            generic_ad_sales=generic_ad_sales,
+            branded_spend=branded_spend,
+            generic_spend=generic_spend,
+            buy_box_pct=buy_box_pct,
+            asp=asp,
+        )
+    )
+
+
 def enrich_with_pro_elasticity(
     panel_rows: list[Any],
     category: str = "general",
