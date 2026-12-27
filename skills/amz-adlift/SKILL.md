@@ -101,6 +101,7 @@ Check `attribution_window_gap` flags (when 7-day post-click Ads orders exceed sa
   Matching MCP tools: `evaluate_campaign_iroas`, `check_experiment_power`, `audit_listing_cosmo_2026`, and `check_operational_guardrails`.
 
 - **Pro-only optimization & execution** (requires `amz_adlift_pro` activated via `amz-adlift auth install-pro --key "AMZ_AL_PRO_..."`):
+  - **Zero-shot branded cannibalization & `iTACoS` (AMZ-Cannibal-PFN, CPU ONNX):** Call `amz_adlift.pro.predict_cannibal_pfn(...)` with daily `total_sales`, `branded_ad_sales`, `generic_ad_sales`, `branded_spend`, `generic_spend`, `buy_box_pct`, and `asp` (min 30 days) for posterior `mean`, `std`, and 90% credible intervals (`q05`, `q50`, `q95`) on `kappa_brand`, `branded_iroas`, `generic_iroas`, and `itacos`.
   - **Equimarginal budget reallocation (KKT water-filling):** `amz-adlift allocate --budget 1100` or MCP tool `optimize_budget_allocation`.
   - **21-day bid-cut simulation:** MCP tool `simulate_keyword_bid_cut(search_query=..., asin=..., spend_change_pct=-0.50, horizon_weeks=3)`.
   - **Upload-ready Seller Central Bulksheet `.xlsx`:**

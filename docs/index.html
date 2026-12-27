@@ -893,6 +893,10 @@ npx skills add flovv/amz-adlift
             <h3>Buy Box, Promo-Day &amp; SQP Funnel Guardrails</h3>
             <p>Parses Seller Central Business Reports to flag Buy Box &lt; 95%, promo-dependency &gt; 30% of days, &lt; 30-day FBA stockout curtailment, FBA vs. FBM net unit margin, and 3-stage SQP funnel bottlenecks (CTR, ATC, Checkout).</p>
           </div>
+          <div class="benefit-item">
+            <h3>Pro: Zero-Shot AMZ-Cannibal-PFN (CPU ONNX)</h3>
+            <p>Available in <code>amz_adlift_pro</code> via <code>predict_cannibal_pfn(...)</code>: pre-trained Transformer PFN returning posterior means and 90% credible intervals for <code>kappa_brand</code>, <code>branded_iroas</code>, <code>generic_iroas</code>, and <code>itacos</code> directly from daily ASIN exports—no GPU or PyTorch required.</p>
+          </div>
         </div>
 
         <pre><code># Evaluate causal iROAS, LTV break-even &amp; sustainable CPC ceiling

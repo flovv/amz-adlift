@@ -210,4 +210,4 @@ Requires $\ge 4$ aligned weeks per `(asin, search_query)`:
 ## Open Core & Pro Extension
 
 - **`amz-adlift` (this repo, MIT):** Pure Python (`>=3.10`) multi-format parsers, funnel isolation, 4-quadrant classifier, white-label HTML/PDF reports, AMC SQL/Markov attribution, CLI, and FastMCP server.
-- **`amz_adlift_pro` (optional licensed extension):** Compiled Cython engine for asymmetric velocity-to-rank elasticity, 21-day bid-cut simulation, KKT equimarginal budget allocation, and Seller Central bulk `.xlsx` bid updates ([Get Pro License](https://buy.polar.sh/polar_cl_Z5M3rAZvxaZs0uflpYT6kB9PnQKliyOEVNNNH3NVEaR)).
+- **`amz_adlift_pro` (optional licensed extension):** Compiled Cython engine for asymmetric velocity-to-rank elasticity, 21-day bid-cut simulation, KKT equimarginal budget allocation, upload-ready bulk `.xlsx` bid updates, and the pre-trained **AMZ-Cannibal-PFN** ONNX model (`predict_cannibal_pfn`) for zero-shot branded cannibalization (`kappa_brand`), `branded_iroas`, `generic_iroas`, and `itacos` with 90% credible intervals on CPU ([Get Pro License](https://buy.polar.sh/polar_cl_Z5M3rAZvxaZs0uflpYT6kB9PnQKliyOEVNNNH3NVEaR)).
