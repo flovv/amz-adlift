@@ -211,3 +211,9 @@ Requires $\ge 4$ aligned weeks per `(asin, search_query)`:
 
 - **`amz-adlift` (this repo, MIT):** Pure Python (`>=3.10`) multi-format parsers, funnel isolation, 4-quadrant classifier, white-label HTML/PDF reports, AMC SQL/Markov attribution, CLI, and FastMCP server.
 - **`amz_adlift_pro` (optional licensed extension):** Compiled Cython engine for asymmetric velocity-to-rank elasticity, 21-day bid-cut simulation, KKT equimarginal budget allocation, upload-ready bulk `.xlsx` bid updates, and the pre-trained **AMZ-Cannibal-PFN** ONNX model (`predict_cannibal_pfn`) for zero-shot branded cannibalization (`kappa_brand`), `branded_iroas`, `generic_iroas`, and `itacos` with 90% credible intervals on CPU ([Get Pro License](https://buy.polar.sh/polar_cl_Z5M3rAZvxaZs0uflpYT6kB9PnQKliyOEVNNNH3NVEaR)).
+
+### Validation Benchmarks (`AMZ-Cannibal-PFN` `v0.2.1`)
+
+See full numbers, limitations, and public-data methodology in [docs/validation_benchmarks.md](docs/validation_benchmarks.md):
+- **Held-out confounded stress tests (`n = 512`):** `generic_iroas` `r = 0.903`, `itacos` `r = 0.872`, `branded_iroas` `r = 0.757` (52% lower MAE than naive attributed ROAS), `kappa_brand` exact 90% CI coverage (`0.898`).
+- **Google Meridian OOD benchmark:** `11 / 12` 90% CIs covered (`91.7%`) with strict monotonic ordering across cannibalization levels on an independent third-party DGP.
